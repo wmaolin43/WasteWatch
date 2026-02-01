@@ -1,0 +1,24 @@
+# Core
+numpy>=1.23
+pyyaml>=6.0
+tqdm>=4.66
+pillow>=10.0
+
+# PyTorch (install according to your CUDA/OS)
+# See: https://pytorch.org/get-started/locally/
+torch>=2.1
+
+# Models
+timm>=0.9
+
+# Monitoring
+opencv-python>=4.8
+
+# Optional API + Web UI (FastAPI serves both)
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+
+# Dev
+pytest>=8.0
+ruff>=0.3

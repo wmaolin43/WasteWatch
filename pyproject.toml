@@ -1,0 +1,16 @@
+[project]
+name = "wastewatch"
+version = "0.1.0"
+description = "Real-time waste (garbage) image classification and monitoring toolkit."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Maolin Wang"}]
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,31 @@
+# Default configuration for WasteWatch
+# English: You can override any field via CLI flags.
+# 日本語: CLIフラグで任意の項目を上書きできます。
+
+seed: 42
+
+data:
+  root_dir: data
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+
+model:
+  backbone: "tf_efficientnetv2_s.in21k"  # timm model name
+  num_classes: 6
+  dropout: 0.2
+
+train:
+  epochs: 15
+  lr: 3.0e-4
+  weight_decay: 0.01
+  amp: true
+  log_every: 20
+  save_dir: checkpoints
+
+monitor:
+  camera_index: 0
+  every_n_frames: 5
+  confidence_threshold: 0.5
+  save_csv: true
+  csv_path: runs/monitor_log.csv
